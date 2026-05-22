@@ -12,10 +12,5 @@ export default defineConfig({
         changeOrigin: true
       }
     }
-  },
-  esbuild: {
-    loader: 'jsx',
-    include: /src\/.*\.js$/,
-    exclude: []
   }
 })
