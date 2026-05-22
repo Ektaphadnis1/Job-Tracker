@@ -37,6 +37,11 @@ TalentTrack is a full-featured, elegant Job Application Tracker built on the MER
 - Runs the React + Vite Frontend on **port 3000** and proxies API traffic.
 - Launches your default web browser to: `http://localhost:3000`.
 
+> [!TIP]
+> **macOS Port 5000 Troubleshooting**:
+> If you are running on macOS and get an `EADDRINUSE: address already in use :::5000` crash, this is because Apple's **AirPlay Receiver** system service listens on port 5000 by default. 
+> To free up the port, navigate to **System Settings** -> **General** -> **AirDrop & Handoff**, and **toggle off the "AirPlay Receiver" checkbox**. Then, re-run `npm run dev` and it will bind and run perfectly!
+
 ---
 
 ## 🌐 Database Connection Setup (MongoDB Atlas)
