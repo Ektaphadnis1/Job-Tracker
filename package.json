@@ -12,6 +12,6 @@
   "dependencies": {
     "concurrently": "^8.2.2"
   },
-  "author": "Antigravity AI",
+  "author": "Ekta Phadnis",
   "license": "ISC"
 }
