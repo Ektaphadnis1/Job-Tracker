@@ -142,13 +142,3 @@ Auth Middleware: Write an authentication middleware in backend/middleware/auth.j
 Scoped Querying: Scope all controller actions to only return or modify entries matching req.user.id.
 Frontend Auth Panel: Implement Login and Registration screens on the frontend with persistent JWT storage in localStorage.
 text
-
----
-
-## Push commands after pasting:
-
-```bash
-cd ~/jobtracker
-git add ANSWERS.md
-git commit -m "Docs: Complete ANSWERS.md with all 5 questions"
-git push origin main
