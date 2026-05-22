@@ -1,0 +1,8 @@
+/* Clean global CSS reset */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background-color: hsl(224, 25%, 8%);
+}
