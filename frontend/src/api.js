@@ -1,4 +1,4 @@
-const API_BASE = '/api';
+const API_BASE = 'http://localhost:5002/api';
 
 /**
  * Custom error class for API requests
@@ -41,7 +41,7 @@ export const api = {
         success: false,
         dbConnected: false,
         dbStatus: 'Offline',
-        dbDetails: 'Backend server is unreachable. Please verify that the server is running on port 5000.'
+        dbDetails: 'Backend server is unreachable. Please verify that the server is running on port 5002.'
       };
     }
   },
